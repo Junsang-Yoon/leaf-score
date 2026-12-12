@@ -3,7 +3,7 @@
 측정 도구: `realtime/bench_yolo_pi.py` (팀원 작성). 잎 ROI 를 잘라 320px 로 추론, 앞 20프레임은 버리고 ROI 1개/2개 시간을 따로 낸다. 판단 기준은 기준선 처리 평균 약 17ms 와 합쳐 33ms(30fps) 안인지.
 학습한 모델도 쓸 수 있게 `--weights` 를 추가했다 (속도는 학습 전 yolo11n.pt 와 거의 같다는 것이 작성자 설명, 실제로 재 봐야 앎).
 
-## 1. 맥에서 Pi 로 복사 (ssh 는 IPv6 라 `-6` 필요, 비밀번호는 팀 단톡 — 여기에 쓰지 않음)
+## 1. 맥에서 Pi 로 복사 (ssh 는 IPv6 라 `-6` 필요)
 ```
 cd "<프로젝트 폴더>"
 rsync -avR -e "ssh -6" --exclude='__pycache__' realtime baseline/overlap_rule.py data/processed/regions_pi <user>@<pi-host>.local:~/leaf-score/

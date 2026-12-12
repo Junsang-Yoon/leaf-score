@@ -19,4 +19,4 @@
 | `live/session_summary.md` | 위 두 폴더 요약 (`tools/session_summary.py` 로 생성) | 이 저장소에서 생성 |
 | `demo_1209/` | 12/9 시연 로그 (csv·txt·log) + 그날 부위 지도 `regions_pi_1209/` (json·npy만) | `~/Desktop/demo1209_logs/` (jpg 2개 제외) |
 | `demo_1209/session_summary.md` | 시연 세션 요약 (`tools/session_summary.py` 로 생성) | 이 저장소에서 생성 |
-| `history/<폴더>/` | 개발 과정 기록: `outputs/` 아래 각 폴더의 .md·.csv·.json 중 1 MB 이하 (`realtime`, `review` 제외). `history/day1204/eval_final/` 은 위 `eval_final/` 과 같은 원본 | `outputs/<폴더>/` |
+| `history/<폴더>/` | 개발 과정 기록: `outputs/` 아래 각 폴더의 .md·.csv·.json 중 1 MB 이하 (`realtime`, `review` 제외). `history/day1204/eval_final/` 은 위 `eval_final/` 과 같은 원본. `outputs/` 바로 아래에 있던 개발 메모 4개(`DEVELOP_1202.md`, `DEVELOP_1203.md`, `overnight_2026-12-02.md`, `summary_2026-12-01.md`)도 `history/` 바로 아래에 있다 | `outputs/<폴더>/`, `outputs/*.md` |
