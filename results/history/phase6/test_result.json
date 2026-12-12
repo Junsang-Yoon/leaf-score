@@ -1,0 +1,53 @@
+{
+ "baseline": {
+  "macro_F1_frame": 0.373,
+  "CI95": [
+   0.281,
+   0.445
+  ],
+  "clip_acc": 0.571,
+  "n_clips": 28,
+  "n_frames": 399
+ },
+ "model (rf)": {
+  "macro_F1_frame": 0.551,
+  "CI95": [
+   0.368,
+   0.745
+  ],
+  "clip_acc": 0.607,
+  "n_clips": 28,
+  "n_frames": 399
+ },
+ "threshold": {
+  "value": 14.179,
+  "sign": 1,
+  "feature": "width_tip45_n"
+ },
+ "cv_mean": {
+  "baseline": 0.322,
+  "logreg": 0.539,
+  "rf": 0.546
+ },
+ "chosen_model": "rf",
+ "test_near_pass_false_touch_rate": {
+  "near": {
+   "n_frames": 171,
+   "false_touch_baseline": 0.977,
+   "false_touch_model": 0.848
+  },
+  "pass": {
+   "n_frames": 735,
+   "false_touch_baseline": 0.788,
+   "false_touch_model": 0.604
+  }
+ },
+ "feature_importance": {
+  "width_tip45_n": 0.22,
+  "width_30_n": 0.168,
+  "width_60_n": 0.097,
+  "rel_u": 0.225,
+  "rel_v": 0.278,
+  "leaf_is_toothed": 0.013
+ }
+}

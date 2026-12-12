@@ -1,0 +1,17 @@
+STATION loading postcard-1
+UPLOADED postcard-1
+STATION ready postcard-1
+STATION loading postcard-2
+UPLOADED postcard-2
+STATION ready postcard-2
+STATION loading postcard-3
+UPLOADED postcard-3
+STATION ready postcard-3
+STATION loading postcard-4
+UPLOAD_RETRY postcard-4
+STATION retry postcard-4
+UPLOADED postcard-4
+STATION ready postcard-4
+STATION loading postcard-5
+UPLOADED postcard-5
+STATION ready postcard-5

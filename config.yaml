@@ -1,0 +1,76 @@
+# Leaf Score 분석 설정 (2026-11-18 확정판, 11/21 부위 변경)
+# 값은 출발점이다. 바꾸면 logs/analysis_log.md 에 사유를 남긴다.
+# 임계값과 매개변수는 학습 세션에서만 조정한다. 잠근 시험 세트로 조정하지 않는다.
+
+paths:
+  raw: data/raw
+  leaf_photos: data/leaf_photos   # 손 없는 잎 사진 (Phase 9, 선택)
+  stress: data/stress             # 잎 조작(거칠게 만지기) 영상. 주 지표에서 제외, 강건성 시험용
+  processed: data/processed
+  outputs: outputs
+
+# 파일명에 쓸 수 있는 잎 종류. 새 종류는 여기에 추가한다.
+leaf_species:
+  - perilla    # 깻잎 (연습용)
+  - spinach    # 시금치 (연습용)
+  - toothed    # 톱니(뾰족) 가장자리 잎, s01 (11/21)
+  - smooth     # 매끈한 가장자리 잎, s01 (11/21)
+
+# 부위 (영역 규칙의 출력). 11/20 교수 피드백: 가장자리 / 잎결 / 잎
+regions: [edge, vein, blade, off]
+voiced_regions: [edge, vein, blade]     # 소리가 나오는 부위 (off 는 무음)
+leaves_per_frame: 2                     # 화면에 잎 A(왼쪽), B(오른쪽)
+
+# 동작 (파일명). 모델 v1 의 학습 라벨은 contact / no_contact 두 가지다.
+actions:
+  touch: contact
+  hover: no_contact
+  pass: no_contact
+  near: exclude_from_training   # 평가에서만 따로 보고
+
+# 포스트잇이 놓인 모서리. 처리 전에 이 영역을 잘라낸다.
+label_corner:
+  position: top-left      # top-left | top-right | bottom-left | bottom-right
+  width_frac: 0.20
+  height_frac: 0.20
+
+# 손끝 추적
+fingertip:
+  landmark_index: 8             # MediaPipe 검지 끝
+  min_detection_confidence: 0.5
+
+# 색 마커 (손톱 스티커). 세션 노트에 마커를 쓴 경우에만 사용
+marker:
+  enabled: false
+  hsv_lower: [140, 80, 80]      # 예시: 분홍. 실제 스티커 색으로 조정
+  hsv_upper: [175, 255, 255]
+
+# 다가가기 / 머무름 / 떠나기 구간 분할
+segmentation:
+  steady_speed_frac: 0.01       # 프레임당 이동이 잎 길이의 이 비율 이하면 머무름
+  steady_min_frames: 10
+
+# 영역 규칙. 모두 잎 길이에 대한 비율
+regions_rule:
+  w_edge_frac: 0.05     # 윤곽선 안쪽 띠 (톱니·잎끝 포함)
+  w_vein_frac: 0.04     # 잎맥 선(주맥 + 선택 옆맥) 양쪽 폭
+  priority: [off, edge, vein, blade]
+
+# 기준선 (비-ML 규칙). size_threshold 는 학습 세션에서 고른다.
+baseline:
+  size_feature: auto            # marker | finger | auto (Gate 2 에서 정함)
+  size_threshold: null
+  steady_speed_frac: 0.01
+
+# 결정 규칙 (기준선과 모델 공통)
+decision:
+  min_contact_frames: 8         # 접촉 판정이 이만큼 연속돼야 접촉 이벤트
+  require_hint: true            # 실시간 루프에서 Hint 버튼을 눌렀을 때만 재생
+
+# 평가
+evaluation:
+  primary_metric: trial_macro_f1_contact
+  bootstrap_unit: trial         # 영상 단위로 재표집
+  bootstrap_n: 2000
+  alpha: 0.05
+  seed: 20261118

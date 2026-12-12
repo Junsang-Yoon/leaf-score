@@ -1,0 +1,16 @@
+{
+ "empty01_vs_empty02_shift_px": [
+  31.19,
+  5.15
+ ],
+ "phase_response": 0.431,
+ "mean_abs_diff": 18.61,
+ "empty_01_first_vs_last10_shift_px": [
+  2.94,
+  0.85
+ ],
+ "empty_02_first_vs_last10_shift_px": [
+  0.0,
+  0.25
+ ]
+}

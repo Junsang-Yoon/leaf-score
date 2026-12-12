@@ -1,0 +1,13 @@
+{
+  "COMPILE-RESULTS.txt": "4386f778eb1e19e1c55658fc5bcbbf41cdaef7b560c4f279b6a64f8102208363",
+  "LeafScore_UNO_v5_dual/LeafScore_UNO_v5_dual.ino": "7ff7aa85f8c1f028431fce6bba8bb252fffc787572f7887a5a174b21eab6096c",
+  "PI-PROTOCOL-v2.md": "5e04264764e51ec585b859c584d62d3f3b330347ea66e118e0edd76d627a4bac",
+  "README-ko.md": "dec910fb2e5cb55ab2b40b2e7acd2034f291fe1af4afb743cbd691fc7d8604de",
+  "TEST-RESULTS.txt": "e2abb3f06e8277b043ccd4a95584451fcca575afcd04c911a3edaddef002ecad",
+  "VALIDATION.txt": "e9458a60e2ce86d606aa942de8f9f7bbd6e59398e3226885b7b3f5296cef6aff",
+  "tests/stubs/Arduino.h": "e8b5f3e7637a4ebded6b0a77258e326ed704c5db5049c6bc4e31b302fd62c903",
+  "tests/stubs/CapacitiveSensor.h": "3587dea5f38c4e2f10c38c3342ba187928b0ec2562640008b1d3d2da8559f7e9",
+  "tests/stubs/DFRobotDFPlayerMini.h": "221dcef4239c5f2de7b4df3bbf3b9ebd3e58eaf19f752c2981a0bd53ea644b35",
+  "tests/stubs/SoftwareSerial.h": "01b40f0c6d55b22e4f828ec423d7d772e51fdd0aeb17f1c4aaf3d6451477d469",
+  "tests/test_behavior.cpp": "782d15538c737cad62d1138b6b26f0968779ad709a9df26e5b59f38b9b5f5964"
+}

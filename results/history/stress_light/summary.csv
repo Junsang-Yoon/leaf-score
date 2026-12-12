@@ -1,0 +1,6 @@
+조건,클립,손끝 검출 프레임 비율,정상 대비 손끝 이동 중앙값(px),v2 규칙 macro-F1,v2 + d-이동 macro-F1,d-이동 부위별
+normal,16,0.977,-,0.656,0.867,edge2/4 vein4/4 blade4/4 off4/4
+dim,16,0.977,2.4,0.718,0.867,edge2/4 vein4/4 blade4/4 off4/4
+bright,16,0.941,13.5,0.643,0.643,edge2/4 vein2/4 blade2/4 off4/4
+warm,16,1.0,4.1,0.611,0.671,edge1/4 vein4/4 blade2/4 off4/4
+cool,16,0.975,6.4,0.879,0.879,edge3/4 vein4/4 blade3/4 off4/4

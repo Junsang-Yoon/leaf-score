@@ -1,0 +1,3 @@
+method,정답률(edge/vein/blade),macro-F1,edge,vein,blade,off
+mask,0.685,0.759,9/18,12/18,16/18,18/18
+box,0.611,0.673,15/18,4/18,14/18,18/18

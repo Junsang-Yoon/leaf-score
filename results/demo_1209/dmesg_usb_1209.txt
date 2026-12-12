@@ -1,0 +1,5 @@
+[    5.905734] cdc_acm 3-1:1.0: ttyACM0: USB ACM device
+[ 5837.800968] usb 3-1: USB disconnect, device number 2
+[ 5839.686518] cdc_acm 3-1:1.0: ttyACM0: USB ACM device
+[ 5866.439375] usb 3-1: USB disconnect, device number 3
+[ 5868.234725] cdc_acm 3-1:1.0: ttyACM0: USB ACM device

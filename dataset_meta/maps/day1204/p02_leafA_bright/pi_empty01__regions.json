@@ -1,0 +1,75 @@
+{
+ "source": "data/raw_1204/p02_leafA_bright_empty.mp4",
+ "image_size": [
+  1280,
+  720
+ ],
+ "leaves": {
+  "L": {
+   "leaf_id": 1,
+   "length_px": 224.2,
+   "w_edge_px": 11,
+   "w_vein_px": 9,
+   "midrib": [
+    [
+     373.0,
+     430.0
+    ],
+    [
+     382.0,
+     189.0
+    ]
+   ],
+   "roi": [
+    240,
+    150,
+    560,
+    600
+   ],
+   "draft": "auto_hsv_pca_contour",
+   "midrib_source": "manual"
+  },
+  "R": {
+   "leaf_id": 2,
+   "length_px": 200.9,
+   "w_edge_px": 10,
+   "w_vein_px": 8,
+   "midrib": [
+    [
+     1000.0,
+     424.0
+    ],
+    [
+     1000.0,
+     236.0
+    ]
+   ],
+   "roi": [
+    820,
+    170,
+    1160,
+    620
+   ],
+   "draft": "auto_hsv_pca_contour",
+   "midrib_source": "manual"
+  }
+ },
+ "status": "\ucd08\uc548, \uc0ac\ub78c \ud655\uc778 \uc804",
+ "options": {
+  "leaf_hsv": null,
+  "no_hull": true,
+  "open_px": 15,
+  "midrib_L": [
+   373.0,
+   430.0,
+   382.0,
+   189.0
+  ],
+  "midrib_R": [
+   1000.0,
+   424.0,
+   1000.0,
+   236.0
+  ]
+ }
+}

@@ -1,0 +1,90 @@
+{'d': 0.01, 'clip': 'p04_leafA_train_L_blade_hover_01', 'want': 'X', 'action': 'hover', 'top': 'X', 'ok': 1, 'counts': '{}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_L_blade_hover_02', 'want': 'X', 'action': 'hover', 'top': 'LV', 'ok': 0, 'counts': '{"LV": 46}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_L_blade_touch_1', 'want': 'LB', 'action': 'touch', 'top': 'LB', 'ok': 1, 'counts': '{"LB": 44}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_L_blade_touch_2', 'want': 'LB', 'action': 'touch', 'top': 'LB', 'ok': 1, 'counts': '{"LB": 47}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_L_blade_touch_3', 'want': 'LB', 'action': 'touch', 'top': 'LB', 'ok': 1, 'counts': '{"LB": 41}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_L_blade_touch_4', 'want': 'LB', 'action': 'touch', 'top': 'LB', 'ok': 1, 'counts': '{"LB": 54}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_L_blade_touch_5', 'want': 'LB', 'action': 'touch', 'top': 'LB', 'ok': 1, 'counts': '{"LB": 45}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_L_blade_touch_6', 'want': 'LB', 'action': 'touch', 'top': 'LE', 'ok': 0, 'counts': '{"LE": 45}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_L_edge_touch_1', 'want': 'LE', 'action': 'touch', 'top': 'X', 'ok': 0, 'counts': '{}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_L_edge_touch_2', 'want': 'LE', 'action': 'touch', 'top': 'X', 'ok': 0, 'counts': '{}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_L_edge_touch_3', 'want': 'LE', 'action': 'touch', 'top': 'X', 'ok': 0, 'counts': '{}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_L_edge_touch_4', 'want': 'LE', 'action': 'touch', 'top': 'LB', 'ok': 0, 'counts': '{"LB": 50}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_L_edge_touch_5', 'want': 'LE', 'action': 'touch', 'top': 'LE', 'ok': 1, 'counts': '{"LE": 64}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_L_edge_touch_6', 'want': 'LE', 'action': 'touch', 'top': 'LE', 'ok': 1, 'counts': '{"LE": 42}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_L_none_pass_01', 'want': 'X', 'action': 'pass', 'top': 'X', 'ok': 1, 'counts': '{}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_L_none_pass_02', 'want': 'X', 'action': 'pass', 'top': 'X', 'ok': 1, 'counts': '{}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_L_vein_touch_1', 'want': 'LV', 'action': 'touch', 'top': 'LV', 'ok': 1, 'counts': '{"LV": 43}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_L_vein_touch_2', 'want': 'LV', 'action': 'touch', 'top': 'LV', 'ok': 1, 'counts': '{"LV": 38}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_L_vein_touch_3', 'want': 'LV', 'action': 'touch', 'top': 'LB', 'ok': 0, 'counts': '{"LB": 56}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_L_vein_touch_4', 'want': 'LV', 'action': 'touch', 'top': 'LV', 'ok': 1, 'counts': '{"LV": 50}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_L_vein_touch_5', 'want': 'LV', 'action': 'touch', 'top': 'LV', 'ok': 1, 'counts': '{"LV": 56}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_L_vein_touch_6', 'want': 'LV', 'action': 'touch', 'top': 'LV', 'ok': 1, 'counts': '{"LV": 48}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_R_blade_hover_01', 'want': 'X', 'action': 'hover', 'top': 'RB', 'ok': 0, 'counts': '{"RB": 28}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_R_blade_hover_02', 'want': 'X', 'action': 'hover', 'top': 'RB', 'ok': 0, 'counts': '{"RB": 16}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_R_blade_touch_1', 'want': 'RB', 'action': 'touch', 'top': 'RB', 'ok': 1, 'counts': '{"RB": 114}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_R_blade_touch_2', 'want': 'RB', 'action': 'touch', 'top': 'RB', 'ok': 1, 'counts': '{"RB": 66}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_R_blade_touch_3', 'want': 'RB', 'action': 'touch', 'top': 'RB', 'ok': 1, 'counts': '{"RB": 60}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_R_blade_touch_4', 'want': 'RB', 'action': 'touch', 'top': 'RB', 'ok': 1, 'counts': '{"RB": 51}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_R_blade_touch_5', 'want': 'RB', 'action': 'touch', 'top': 'RB', 'ok': 1, 'counts': '{"RB": 52}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_R_blade_touch_6', 'want': 'RB', 'action': 'touch', 'top': 'RB', 'ok': 1, 'counts': '{"RB": 53}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_R_edge_touch_1', 'want': 'RE', 'action': 'touch', 'top': 'RE', 'ok': 1, 'counts': '{"RE": 51}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_R_edge_touch_2', 'want': 'RE', 'action': 'touch', 'top': 'X', 'ok': 0, 'counts': '{}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_R_edge_touch_3', 'want': 'RE', 'action': 'touch', 'top': 'RB', 'ok': 0, 'counts': '{"RB": 44}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_R_edge_touch_4', 'want': 'RE', 'action': 'touch', 'top': 'RB', 'ok': 0, 'counts': '{"RB": 28}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_R_edge_touch_5', 'want': 'RE', 'action': 'touch', 'top': 'X', 'ok': 0, 'counts': '{}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_R_edge_touch_6', 'want': 'RE', 'action': 'touch', 'top': 'X', 'ok': 0, 'counts': '{}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_R_none_pass_01', 'want': 'X', 'action': 'pass', 'top': 'X', 'ok': 1, 'counts': '{}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_R_none_pass_02', 'want': 'X', 'action': 'pass', 'top': 'X', 'ok': 1, 'counts': '{}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_R_vein_touch_1', 'want': 'RV', 'action': 'touch', 'top': 'RV', 'ok': 1, 'counts': '{"RV": 51}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_R_vein_touch_2', 'want': 'RV', 'action': 'touch', 'top': 'RB', 'ok': 0, 'counts': '{"RB": 54}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_R_vein_touch_3', 'want': 'RV', 'action': 'touch', 'top': 'RB', 'ok': 0, 'counts': '{"RB": 50}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_R_vein_touch_4', 'want': 'RV', 'action': 'touch', 'top': 'RE', 'ok': 0, 'counts': '{"RE": 51}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_R_vein_touch_5', 'want': 'RV', 'action': 'touch', 'top': 'RE', 'ok': 0, 'counts': '{"RE": 45}', 'tie': ''}
+{'d': 0.01, 'clip': 'p04_leafA_train_R_vein_touch_6', 'want': 'RV', 'action': 'touch', 'top': 'RV', 'ok': 1, 'counts': '{"RV": 59}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_L_blade_hover_01', 'want': 'X', 'action': 'hover', 'top': 'LE', 'ok': 0, 'counts': '{"LE": 9}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_L_blade_hover_02', 'want': 'X', 'action': 'hover', 'top': 'LV', 'ok': 0, 'counts': '{"LV": 41}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_L_blade_touch_1', 'want': 'LB', 'action': 'touch', 'top': 'LB', 'ok': 1, 'counts': '{"LB": 44}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_L_blade_touch_2', 'want': 'LB', 'action': 'touch', 'top': 'LB', 'ok': 1, 'counts': '{"LB": 47}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_L_blade_touch_3', 'want': 'LB', 'action': 'touch', 'top': 'LB', 'ok': 1, 'counts': '{"LB": 41}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_L_blade_touch_4', 'want': 'LB', 'action': 'touch', 'top': 'LB', 'ok': 1, 'counts': '{"LB": 54}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_L_blade_touch_5', 'want': 'LB', 'action': 'touch', 'top': 'LB', 'ok': 1, 'counts': '{"LB": 45}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_L_blade_touch_6', 'want': 'LB', 'action': 'touch', 'top': 'LE', 'ok': 0, 'counts': '{"LE": 45}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_L_edge_touch_1', 'want': 'LE', 'action': 'touch', 'top': 'X', 'ok': 0, 'counts': '{}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_L_edge_touch_2', 'want': 'LE', 'action': 'touch', 'top': 'X', 'ok': 0, 'counts': '{}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_L_edge_touch_3', 'want': 'LE', 'action': 'touch', 'top': 'X', 'ok': 0, 'counts': '{}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_L_edge_touch_4', 'want': 'LE', 'action': 'touch', 'top': 'LB', 'ok': 0, 'counts': '{"LB": 49}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_L_edge_touch_5', 'want': 'LE', 'action': 'touch', 'top': 'LE', 'ok': 1, 'counts': '{"LE": 61}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_L_edge_touch_6', 'want': 'LE', 'action': 'touch', 'top': 'LE', 'ok': 1, 'counts': '{"LE": 42}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_L_none_pass_01', 'want': 'X', 'action': 'pass', 'top': 'X', 'ok': 1, 'counts': '{}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_L_none_pass_02', 'want': 'X', 'action': 'pass', 'top': 'X', 'ok': 1, 'counts': '{}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_L_vein_touch_1', 'want': 'LV', 'action': 'touch', 'top': 'LV', 'ok': 1, 'counts': '{"LV": 43}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_L_vein_touch_2', 'want': 'LV', 'action': 'touch', 'top': 'LV', 'ok': 1, 'counts': '{"LV": 47}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_L_vein_touch_3', 'want': 'LV', 'action': 'touch', 'top': 'LB', 'ok': 0, 'counts': '{"LB": 56}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_L_vein_touch_4', 'want': 'LV', 'action': 'touch', 'top': 'LV', 'ok': 1, 'counts': '{"LV": 50}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_L_vein_touch_5', 'want': 'LV', 'action': 'touch', 'top': 'LV', 'ok': 1, 'counts': '{"LV": 56}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_L_vein_touch_6', 'want': 'LV', 'action': 'touch', 'top': 'LV', 'ok': 1, 'counts': '{"LV": 48}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_R_blade_hover_01', 'want': 'X', 'action': 'hover', 'top': 'RB', 'ok': 0, 'counts': '{"RB": 28}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_R_blade_hover_02', 'want': 'X', 'action': 'hover', 'top': 'RB', 'ok': 0, 'counts': '{"RB": 16}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_R_blade_touch_1', 'want': 'RB', 'action': 'touch', 'top': 'RB', 'ok': 1, 'counts': '{"RB": 114}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_R_blade_touch_2', 'want': 'RB', 'action': 'touch', 'top': 'RB', 'ok': 1, 'counts': '{"RB": 66}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_R_blade_touch_3', 'want': 'RB', 'action': 'touch', 'top': 'RB', 'ok': 1, 'counts': '{"RB": 60}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_R_blade_touch_4', 'want': 'RB', 'action': 'touch', 'top': 'RB', 'ok': 1, 'counts': '{"RB": 51}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_R_blade_touch_5', 'want': 'RB', 'action': 'touch', 'top': 'RB', 'ok': 1, 'counts': '{"RB": 52}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_R_blade_touch_6', 'want': 'RB', 'action': 'touch', 'top': 'RB', 'ok': 1, 'counts': '{"RB": 53}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_R_edge_touch_1', 'want': 'RE', 'action': 'touch', 'top': 'RE', 'ok': 1, 'counts': '{"RE": 51}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_R_edge_touch_2', 'want': 'RE', 'action': 'touch', 'top': 'X', 'ok': 0, 'counts': '{}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_R_edge_touch_3', 'want': 'RE', 'action': 'touch', 'top': 'RB', 'ok': 0, 'counts': '{"RB": 44}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_R_edge_touch_4', 'want': 'RE', 'action': 'touch', 'top': 'RB', 'ok': 0, 'counts': '{"RB": 24, "RE": 11}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_R_edge_touch_5', 'want': 'RE', 'action': 'touch', 'top': 'X', 'ok': 0, 'counts': '{}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_R_edge_touch_6', 'want': 'RE', 'action': 'touch', 'top': 'X', 'ok': 0, 'counts': '{}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_R_none_pass_01', 'want': 'X', 'action': 'pass', 'top': 'X', 'ok': 1, 'counts': '{}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_R_none_pass_02', 'want': 'X', 'action': 'pass', 'top': 'X', 'ok': 1, 'counts': '{}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_R_vein_touch_1', 'want': 'RV', 'action': 'touch', 'top': 'RV', 'ok': 1, 'counts': '{"RV": 51}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_R_vein_touch_2', 'want': 'RV', 'action': 'touch', 'top': 'RB', 'ok': 0, 'counts': '{"RB": 54}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_R_vein_touch_3', 'want': 'RV', 'action': 'touch', 'top': 'RB', 'ok': 0, 'counts': '{"RB": 50}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_R_vein_touch_4', 'want': 'RV', 'action': 'touch', 'top': 'RE', 'ok': 0, 'counts': '{"RE": 51}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_R_vein_touch_5', 'want': 'RV', 'action': 'touch', 'top': 'RE', 'ok': 0, 'counts': '{"RE": 45}', 'tie': ''}
+{'d': 0.0, 'clip': 'p04_leafA_train_R_vein_touch_6', 'want': 'RV', 'action': 'touch', 'top': 'RV', 'ok': 1, 'counts': '{"RV": 60}', 'tie': ''}
+d 0.01 26 / 44 ties []
+d 0.0 25 / 44 ties []

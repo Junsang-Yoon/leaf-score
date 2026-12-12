@@ -1,0 +1,11 @@
+src,light,clips_ok,hand_found
+bg,bright,6/10,0.427
+bg,cool,4/10,0.018
+bg,dim,4/10,0.427
+bg,normal,7/10,0.426
+bg,warm,5/10,0.914
+bgshift:0.04,bright,6/10,0.427
+bgshift:0.04,cool,4/10,0.018
+bgshift:0.04,dim,4/10,0.427
+bgshift:0.04,normal,7/10,0.426
+bgshift:0.04,warm,4/10,0.914

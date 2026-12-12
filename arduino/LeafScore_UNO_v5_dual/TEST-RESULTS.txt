@@ -1,0 +1,14 @@
+PASS independent playback, heartbeat, release, right B5 mapping
+PASS legacy snapshots
+PASS invalid/overlong serial lines never update camera state
+PASS camera freshness and dual electrode fallback
+PASS minimum applies to part changes, never release
+PASS overlap recording/export/replay and endpoint stop
+PASS 80-event capacity reserves final stop
+PASS 120-second automatic finish
+PASS hint exclusion and end-of-hint feedback
+PASS stop requires release before live restart
+PASS one disconnected module doesn't block other leaf
+PASS long free-play renewal
+PASS millis rollover
+PASS short hint / long replay button

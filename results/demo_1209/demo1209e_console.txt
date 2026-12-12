@@ -1,0 +1,43 @@
+nohup: ignoring input
+[기준선 고정값] {'theta': 0.3, 'T': 0.1, 'k': 0.1, 'entry_s': 0.2, 'vmax_frac': 0.012} | 피부색 {'cr': (125, 150), 'cb': (95, 125), 'y_min': 60} | ROI {'L': (240, 150, 560, 600), 'R': (820, 170, 1160, 620)}
+[0:44:06.919386472] [2225] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:330 [0mlibcamera v0.5.2+99-bfd68f78
+[0:44:06.926522837] [2234] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:720 [0mlibpisp version v1.2.1 981977ff21f3 29-04-2025 (14:13:50)
+[0:44:07.003073799] [2234] [1;32m INFO [1;37mIPAProxy [1;34mipa_proxy.cpp:180 [0mUsing tuning file /usr/share/libcamera/ipa/rpi/pisp/imx708.json
+[0:44:07.010224275] [2234] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:220 [0mAdding camera '/base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a' for pipeline handler rpi/pisp
+[0:44:07.010253441] [2234] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1179 [0mRegistered camera /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a to CFE device /dev/media0 and ISP device /dev/media1 using PiSP variant BCM2712_D0
+[0:44:07.013415915] [2225] [1;32m INFO [1;37mCamera [1;34mcamera.cpp:1215 [0mconfiguring streams: (0) 1280x720-RGB888/Rec709/Rec709/None/Full (1) 2304x1296-RGGB_PISP_COMP1/RAW
+[0:44:07.013510303] [2234] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1483 [0mSensor: /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a - Selected sensor format: 2304x1296-SRGGB10_1X10/RAW - Selected CFE format: 2304x1296-PC1R/RAW
+[pi] 센서 모드 요청 2304x1296 → 설정된 센서: output_size=(2304, 1296) bit_depth=10 | 출력 main=(1280, 720)
+[pi] 실제 ScalerCrop=(0, 0, 4608, 2592) (전체 화면이면 센서 전체 영역, 예 (0, 0, 2304, 1296)) | 센서 모드 목록 중 선택됨: (2304, 1296)
+[pi] LensPosition=2.5 AWB=indoor 노출=자동 180도회전=켜짐
+[bg] 빈 화면 3.0초 학습 중 (손을 치우세요)
+[tip] YOLO (model/fingertip_runs/day1204_full/weights/best_ncnn_model) imgsz=320 device=cpu 박스 없음 처리=none | min-conf=0.35 (명령줄), 게이트 방식=immediate: 배경차분으로 손이 있는 잎만 골라 그 잎에만 실행
+[tip-shift] 손끝 이동 0.01 × 잎 길이 234.9px = 2.35px
+[arduino-log] outputs/realtime/demo1209e_arduino.csv
+[postcard] 완성 블록을 outputs/postcards/test 에 저장
+[postcard] audio worker started; see audio-worker.log
+Loading model/fingertip_runs/day1204_full/weights/best_ncnn_model for NCNN inference...
+[  0.63s f19] 판정 X -> LB
+[  1.20s f36] 판정 LB -> X
+[  4.97s f149] 판정 X -> LB
+[  6.53s f196] 판정 LB -> X
+[  7.27s f218] 판정 X -> RB
+[통계   10.0s] 처리 평균 31.3 ms (p95 34.9) | 실제 fps 24.6 | 판정 RB
+[통계   20.0s] 처리 평균 47.0 ms (p95 60.8) | 실제 fps 20.6 | 판정 RB
+[ 18.17s f545] 판정 RB -> X
+[ 18.20s f546] 판정 X -> RB
+[ 18.23s f547] 판정 RB -> X
+[ 19.93s f598] 판정 X -> RB
+[ 21.03s f631] 판정 RB -> X
+[ 21.07s f632] 판정 X -> RB
+[ 22.63s f679] 판정 RB -> X
+[ 22.67s f680] 판정 X -> RB
+[ 22.70s f681] 판정 RB -> X
+[ 22.73s f682] 판정 X -> RB
+[ 22.80s f684] 판정 RB -> X
+[통계   30.0s] 처리 평균 29.2 ms (p95 50.4) | 실제 fps 27.3 | 판정 X
+[ 26.67s f800] 판정 X -> RB
+[ 31.80s f954] 판정 RB -> X
+[통계   40.1s] 처리 평균 30.0 ms (p95 55.0) | 실제 fps 25.8 | 판정 X
+[통계   50.1s] 처리 평균 11.3 ms (p95 12.9) | 실제 fps 30.0 | 판정 X
+[통계   60.1s] 처리 평균 12.4 ms (p95 12.8) | 실제 fps 30.0 | 판정 X

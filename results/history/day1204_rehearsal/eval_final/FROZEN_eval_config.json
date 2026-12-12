@@ -1,0 +1,82 @@
+{
+ "frozen_at": "2026-12-05 11:54:33",
+ "v3_d": 0.04,
+ "yolo": {
+  "weights": "model/fingertip_runs/day1204_rehearsal_full/weights/best.pt",
+  "sha256": "a1e6b02cfec5fc53dbb55ea115ce6d48d08ddc60a826e90551adea7dc6a8a20a",
+  "min_conf": 0.95,
+  "min_conf_source": "model/fingertip_runs/day1204_rehearsal_full/min_conf.txt",
+  "tip_shift": 0.0,
+  "fallback": "none",
+  "gate_mode": "immediate",
+  "imgsz": 320
+ },
+ "baseline": {
+  "BASELINE": {
+   "theta": 0.3,
+   "T": 0.1,
+   "k": 0.1,
+   "entry_s": 0.2,
+   "vmax_frac": 0.012
+  },
+  "SKIN": {
+   "cr": [
+    125,
+    150
+   ],
+   "cb": [
+    95,
+    125
+   ],
+   "y_min": 60
+  },
+  "ROI": {
+   "L": [
+    240,
+    150,
+    560,
+    600
+   ],
+   "R": [
+    820,
+    170,
+    1160,
+    620
+   ]
+  },
+  "RELEASE_FRAMES": 5
+ },
+ "map_options": {
+  "_설명": "사람별 지도를 만들 때 make_regions_pi.py 에 넘기는 옵션. 잎마다(leaf 이름 = 파일명의 두 번째 조각) 따로 정한다. 잎을 바꾸면 주맥 좌표를 다시 정해야 한다 (leafA 에만 해당). 여기에 없는 잎은 옵션 없이 만들고 경고를 낸다.",
+  "map_final": "data/processed/regions_pi_final2/pi_empty01",
+  "leaf_options": {
+   "leafA": [
+    "--no-hull",
+    "--midrib-L",
+    "373,430,382,189",
+    "--midrib-R",
+    "1000,424,1000,236",
+    "--open-px",
+    "15"
+   ]
+  },
+  "_open_px_메모": "--open-px 15 는 12/4 p01 empty 에서 --no-hull 만으로는 왼쪽 잎 오른쪽에 배경 덩어리가 같이 잡혀(잎 길이 346px) 추가한 값. 사용자가 준 옵션이 아니라 내가 넣은 것 → 확인 필요. map_final(regions_pi_final2)은 기본 5px 로 만든 지도.",
+  "map_overrides": {
+   "p01_leafA_dark": {
+    "open_px": 17,
+    "_메모": "12/4 p01 dark empty: 15 에서는 오른 잎 윤곽에 테이프 조각이 붙음(길이 244.6px). 16 은 작은 돌기가 남고(208.0px), 17 부터 떨어짐(187.3px, 면적 21509 ≈ p01_lock 오른 잎 21386). 20 과 면적 IoU 0.965. 최소값 17 사용."
+   }
+  }
+ },
+ "manifest_sha256": "5f44a9fab73865cdd94d37579fc91bf7297d76790b94c326c6b850b6223b311a",
+ "exclude_clips_sha256": "adf206abe3721c7bcdb29d520fd18eadd5b9372215e16cc7e70fef86971cef3d",
+ "lock_labels_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "lock_labels_n": 0,
+ "selection_evidence": {
+  "v3_d": "outputs/day1204/choose_d.md (격자 확장 1205 절)",
+  "yolo_tip_shift": "outputs/day1204/choose_d_yolo.md",
+  "min_conf": "outputs/day1204/choose_conf.md",
+  "epochs": "outputs/day1204/choose_epochs.md"
+ },
+ "rule": "선택은 train(p03·p04) 데이터로만, 이 파일 이후 재선택 금지. 평가 세트: lock(p01·p02), bright, dark."
+}

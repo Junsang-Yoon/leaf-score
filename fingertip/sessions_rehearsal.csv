@@ -1,0 +1,13 @@
+video,person,session,bg_video,action
+data/pilot/20261201_pi/empty_01.mp4,dummy_empty_01,pilot_pi_1201,data/pilot/20261201_pi/empty_01.mp4,empty_01
+data/pilot/20261201_pi/empty_02.mp4,dummy_empty_02,pilot_pi_1201,data/pilot/20261201_pi/empty_01.mp4,empty_02
+data/pilot/20261201_pi/left_blade_hover_01.mp4,dummy_left_blade_hover_01,pilot_pi_1201,data/pilot/20261201_pi/empty_01.mp4,left_blade_hover_01
+data/pilot/20261201_pi/left_blade_touch_01.mp4,dummy_left_blade_touch_01,pilot_pi_1201,data/pilot/20261201_pi/empty_01.mp4,left_blade_touch_01
+data/pilot/20261201_pi/left_edge_touch_01.mp4,dummy_left_edge_touch_01,pilot_pi_1201,data/pilot/20261201_pi/empty_01.mp4,left_edge_touch_01
+data/pilot/20261201_pi/left_none_pass_01.mp4,dummy_left_none_pass_01,pilot_pi_1201,data/pilot/20261201_pi/empty_01.mp4,left_none_pass_01
+data/pilot/20261201_pi/left_vein_touch_01.mp4,dummy_left_vein_touch_01,pilot_pi_1201,data/pilot/20261201_pi/empty_01.mp4,left_vein_touch_01
+data/pilot/20261201_pi/right_blade_hover_01.mp4,dummy_right_blade_hover_01,pilot_pi_1201,data/pilot/20261201_pi/empty_01.mp4,right_blade_hover_01
+data/pilot/20261201_pi/right_blade_touch_01.mp4,dummy_right_blade_touch_01,pilot_pi_1201,data/pilot/20261201_pi/empty_01.mp4,right_blade_touch_01
+data/pilot/20261201_pi/right_edge_touch_01.mp4,dummy_right_edge_touch_01,pilot_pi_1201,data/pilot/20261201_pi/empty_01.mp4,right_edge_touch_01
+data/pilot/20261201_pi/right_none_pass_01.mp4,dummy_right_none_pass_01,pilot_pi_1201,data/pilot/20261201_pi/empty_01.mp4,right_none_pass_01
+data/pilot/20261201_pi/right_vein_touch_01.mp4,dummy_right_vein_touch_01,pilot_pi_1201,data/pilot/20261201_pi/empty_01.mp4,right_vein_touch_01

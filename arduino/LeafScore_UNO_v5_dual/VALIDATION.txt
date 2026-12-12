@@ -1,0 +1,24 @@
+LeafScore UNO v5 dual — 2026-12-04
+Target: arduino:avr:uno, ATmega328P
+Arduino AVR Boards 1.8.8
+Arduino CLI 1.6.0
+CapacitiveSensor 0.5.1
+DFRobotDFPlayerMini 1.0.6
+SoftwareSerial 1.0 (Arduino AVR core)
+
+Real AVR compile: PASS
+Flash 11258 / 32256 bytes (34%)
+Static SRAM 1172 / 2048 bytes (57%); 876 bytes available for stack/local variables.
+Warm build output is in COMPILE-RESULTS.txt.
+First full build emitted only unused-parameter warnings in Arduino core new.cpp.
+
+Host g++ behavioral simulation: 14 scenario groups PASS; TEST-RESULTS.txt.
+The stubs model state transitions and commands, not serial electrical timing or MP3 decoding.
+Real circuit, SD-card behavior, speaker output, Pi integration: NOT TESTED here.
+
+Reproduce simulation from package root:
+g++ -std=c++11 -Wall -Wextra -Werror -I tests/stubs tests/test_behavior.cpp -o /tmp/leafscore-v5-tests
+/tmp/leafscore-v5-tests
+
+Reproduce UNO compile:
+arduino-cli compile --fqbn arduino:avr:uno LeafScore_UNO_v5_dual

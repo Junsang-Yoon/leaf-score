@@ -1,0 +1,7 @@
+map,status,bg_dx,bg_dy,bg_shift_px,L_center_px,L_midrib_end_px,L_length_diff_px,R_center_px,R_midrib_end_px,R_length_diff_px
+p01_leafA_lock,ok,3.62,-59.38,59.49,32.4,62.1,-76.4,47.7,63.4,-17.4
+p02_leafA_lock,ok,4.83,-58.06,58.26,33.0,63.0,-75.3,68.0,140.8,57.7
+p91_leafA_train,ok,3.62,-59.38,59.49,32.4,62.1,-76.4,47.7,63.4,-17.4
+p92_leafA_train,ok,3.62,-59.38,59.49,32.4,62.1,-76.4,47.7,63.4,-17.4
+p93_leafA_bright,ok,3.62,-59.38,59.49,32.4,62.1,-76.4,47.7,63.4,-17.4
+p94_leafA_dark,ok,4.83,-58.06,58.26,33.0,63.0,-75.3,68.0,140.8,57.7

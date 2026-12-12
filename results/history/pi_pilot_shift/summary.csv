@@ -1,0 +1,21 @@
+frac,clip,정답,프레임,소리 난 비율,나온 판정,맞은 부위 비율(소리 난 프레임 중),가장 오래 난 소리
+0.0,left_blade_hover_01,X(소리 없어야),199,0.0,X:199,,
+0.0,left_blade_touch_01,LB,199,0.312,"X:137, LV:38, LB:24",0.387,LV
+0.0,left_edge_touch_01,LE,199,0.296,"X:140, LE:59",1.0,LE
+0.0,left_none_pass_01,X(소리 없어야),199,0.0,X:199,,
+0.0,left_vein_touch_01,LV,199,0.256,"X:148, LB:51",0.0,LB
+0.0,right_blade_hover_01,X(소리 없어야),201,0.199,"X:161, RB:40",,
+0.0,right_blade_touch_01,RB,199,0.312,"X:137, RB:62",1.0,RB
+0.0,right_edge_touch_01,RE,201,0.244,"X:152, RE:49",1.0,RE
+0.0,right_none_pass_01,X(소리 없어야),201,0.0,X:201,,
+0.0,right_vein_touch_01,RV,201,0.229,"X:155, RV:46",1.0,RV
+0.04,left_blade_hover_01,X(소리 없어야),199,0.0,X:199,,
+0.04,left_blade_touch_01,LB,199,0.291,"X:141, LV:58",0.0,LV
+0.04,left_edge_touch_01,LE,199,0.296,"X:140, LE:59",1.0,LE
+0.04,left_none_pass_01,X(소리 없어야),199,0.0,X:199,,
+0.04,left_vein_touch_01,LV,199,0.256,"X:148, LB:51",0.0,LB
+0.04,right_blade_hover_01,X(소리 없어야),201,0.199,"X:161, RB:40",,
+0.04,right_blade_touch_01,RB,199,0.312,"X:137, RB:62",1.0,RB
+0.04,right_edge_touch_01,RE,201,0.244,"X:152, RE:49",1.0,RE
+0.04,right_none_pass_01,X(소리 없어야),201,0.0,X:201,,
+0.04,right_vein_touch_01,RV,201,0.229,"X:155, RV:46",1.0,RV

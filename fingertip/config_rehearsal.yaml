@@ -1,0 +1,22 @@
+# 리허설 설정 — 파이프라인 시험용, 성능 아님. 사람 ID 는 클립별 가짜 값(dummy_<클립>)이라 '사람 단위 분할'은 형식만 시험한다.
+name: rehearsal
+sessions_csv: fingertip/sessions_rehearsal.csv   # 없으면 make_sessions_rehearsal.py 가 만든다
+frame_rate_per_s: 4          # 손이 보이는 구간에서 초당 추출 장수 (3–5 권장)
+no_hand_fraction: 0.20       # 전체 중 손 없는 프레임 비율 (약 20%)
+dedupe_min_move_px: 6        # 직전에 저장한 프레임보다 손끝이 이만큼 안 움직였고 화면 차이가 작으면 건너뜀
+dedupe_min_img_diff: 3.0     # 64x36 회색 평균 절대차 문턱
+seed: 0
+label_box_px: 32             # 초안 라벨 박스 한 변(px, 1280x720 기준). 상수 — 최종 값은 라벨링 규칙서(초안)에서 사람이 승인
+test_persons: [dummy_right_edge_touch_01, dummy_left_vein_touch_01]
+val_persons:  [dummy_right_none_pass_01, dummy_left_blade_hover_01]   # 비우면 남은 사람 중 일부를 자동 선택
+train:
+  base_model: model/pretrained/yolo11n.pt     # 공식 Ultralytics 사전학습 가중치 (자동 다운로드)
+  imgsz: 640
+  epochs: 3                  # 리허설: 몇 epoch 만
+  batch: 16
+  device: mps                # 불가하면 cpu 로 대체
+eval:
+  conf: 0.25
+  bootstrap: 1000
+  theta: 0.3                 # 기준선 고정값 (겹침 판정에 그대로 사용)
+  k: 0.10

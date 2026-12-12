@@ -1,0 +1,7 @@
+조합,touch macro-F1,n_touch,pass events/영상,n_pass,hover 이벤트 비율
+없음,0.909,56,3.57,28,40/42
+speed,0.818,56,0.93,28,38/42
+entry,0.835,56,1.21,28,38/42
+refire,0.89,56,3.39,28,41/42
+entry+refire,0.835,56,1.11,28,38/42
+speed+entry+refire,0.803,56,0.11,28,31/42

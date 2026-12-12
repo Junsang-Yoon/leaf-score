@@ -1,0 +1,53 @@
+{
+ "baseline": {
+  "macro_F1_frame": 0.636,
+  "CI95": [
+   0.437,
+   0.826
+  ],
+  "clip_acc": 0.786,
+  "n_clips": 28,
+  "n_frames": 399
+ },
+ "model (logreg)": {
+  "macro_F1_frame": 0.654,
+  "CI95": [
+   0.507,
+   0.801
+  ],
+  "clip_acc": 0.714,
+  "n_clips": 28,
+  "n_frames": 399
+ },
+ "threshold": {
+  "value": -0.004,
+  "sign": 1,
+  "feature": "width_tip45_n"
+ },
+ "cv_mean": {
+  "baseline": 0.547,
+  "logreg": 0.626,
+  "rf": 0.596
+ },
+ "chosen_model": "logreg",
+ "test_near_pass_false_touch_rate": {
+  "near": {
+   "n_frames": 171,
+   "false_touch_baseline": 0.474,
+   "false_touch_model": 0.62
+  },
+  "pass": {
+   "n_frames": 730,
+   "false_touch_baseline": 0.374,
+   "false_touch_model": 0.404
+  }
+ },
+ "coef": {
+  "width_tip45_n": 0.578,
+  "width_30_n": 0.735,
+  "width_60_n": -0.501,
+  "rel_u": -0.027,
+  "rel_v": -0.023,
+  "leaf_is_toothed": -0.486
+ }
+}

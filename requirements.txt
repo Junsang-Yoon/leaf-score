@@ -1,0 +1,10 @@
+# 출발점이다. Python 3.11 또는 3.12 가상환경을 권장한다.
+# 설치가 실패하면 버전을 확인해 고치고 logs/analysis_log.md 에 남긴다.
+opencv-python
+numpy
+pandas
+pyyaml
+matplotlib
+scikit-learn
+mediapipe
+# 모델 v1 은 scikit-learn 으로 충분하다. 손끝 이미지 패치 CNN(개선 모델)을 시도할 때만 torch 를 추가한다.

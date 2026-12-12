@@ -1,0 +1,7 @@
+video,person,session,bg_video,action
+data/raw_1204_rehearsal/p01_leafA_lock_L_edge_touch_01.mp4,p01,lock,data/raw_1204_rehearsal/p01_leafA_lock_empty.mp4,left_edge_touch_01
+data/raw_1204_rehearsal/p01_leafA_lock_R_vein_touch_01.mp4,p01,lock,data/raw_1204_rehearsal/p01_leafA_lock_empty.mp4,right_vein_touch_01
+data/raw_1204_rehearsal/p02_leafA_lock_L_blade_touch_01.mp4,p02,lock,data/raw_1204_rehearsal/p02_leafA_lock_empty.mp4,left_blade_touch_01
+data/raw_1204_rehearsal/p02_leafA_lock_R_blade_touch_01.mp4,p02,lock,data/raw_1204_rehearsal/p02_leafA_lock_empty.mp4,right_blade_touch_01
+data/raw_1204_rehearsal/p93_leafA_bright_L_none_pass_01.mp4,p93,bright,data/raw_1204_rehearsal/p93_leafA_bright_empty.mp4,left_none_pass_01
+data/raw_1204_rehearsal/p94_leafA_dark_R_none_pass_01.mp4,p94,dark,data/raw_1204_rehearsal/p94_leafA_dark_empty.mp4,right_none_pass_01

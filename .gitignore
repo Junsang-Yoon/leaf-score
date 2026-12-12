@@ -1,0 +1,39 @@
+# 데이터·결과물 (원본 영상, 가공 데이터, 실행 출력)
+data/
+outputs/
+
+# 데이터셋 폴더 (손톱 박스 프레임·크롭·라벨 묶음·학습 실행)
+**/roi_dataset/
+**/roi_dataset_full/
+**/images/
+**/images_all/
+**/labels/
+**/labels_all/
+**/labels_draft/
+**/label_packs/
+**/returned/
+model/fingertip_runs/
+
+# 이미지·영상
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+*.heic
+*.HEIC
+*.mp4
+*.MP4
+*.mov
+*.MOV
+
+# 키·설정 파일
+upload.json
+.station-relay.json
+
+# 파이썬 캐시
+__pycache__/
+*.pyc
+
+# 저장소에 넣는 손톱 박스 라벨(txt만, 이미지 없음) — 위 **/labels/ 규칙의 예외
+!dataset_meta/labels/
+!dataset_meta/labels/**

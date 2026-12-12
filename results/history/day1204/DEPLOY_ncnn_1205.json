@@ -1,0 +1,25 @@
+{
+ "created": "2026-12-05 12:42:48",
+ "source_pt": "model/fingertip_runs/day1204_full/weights/best.pt",
+ "source_pt_sha256": "8b7818d40796148cbbd5a8970bd460ed63d1b0f98863a7dae4e04b029cc267c9",
+ "source_pt_matches_frozen": true,
+ "export": {
+  "format": "ncnn",
+  "imgsz": 320,
+  "tool": "ultralytics 8.4.224 (envs/yolo), ncnn 1.0.20261020"
+ },
+ "ncnn_dir": "model/fingertip_runs/day1204_full/weights/best_ncnn_model",
+ "files": {
+  "metadata.yaml": "e2efc76370f2b771d174412b799e6fe2687f260ba58ecb6317f9f5d0dd5637c9",
+  "model.ncnn.bin": "8ac727e9b4e81733e70b4b701db5267ee78835ba8b040a3dca680e8fd9d720bd",
+  "model.ncnn.param": "7ee99b3fe7048582f15bb1dbd0fbff9f4b0106d596d18a2bde5aa6bf53285bb1",
+  "model_ncnn.py": "e6946221623dbe056a117cad25d5f20b3b0f59525e06c881c231c2af72747d81"
+ },
+ "frozen_settings": {
+  "min_conf": 0.35,
+  "tip_shift": 0.01,
+  "fallback": "none",
+  "gate_mode": "immediate"
+ },
+ "mac_check": "p03_leafA_train_R_vein_touch_2 (학습 클립)에서 .pt 와 NCNN 의 판정 139/139 같음, 손끝 차 최대 1.4px, 신뢰도 차 최대 0.010 (맥북)"
+}

@@ -1,0 +1,12 @@
+clip,frames,hand_detected_pct,proc_fps
+smooth01_blade_touch_05,41,0.0,11.8
+smooth01_blade_hover_05,51,0.0,18.5
+smooth01_vein_touch_03,50,0.0,19.5
+smooth01_vein_hover_03,46,0.0,21.0
+toothed01_edge_touch_08,36,0.0,38.7
+toothed01_edge_hover_08,48,0.0,42.6
+toothed01_edge_near_08,32,0.0,36.1
+toothed01_edge_touch_01,117,0.0,61.8
+toothed01_edge_hover_01,150,0.0,63.3
+toothed01_blade_touch_06,53,3.8,21.3
+toothed01_blade_hover_06,47,0.0,21.4

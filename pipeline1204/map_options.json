@@ -1,0 +1,22 @@
+{
+  "_설명": "사람별 지도를 만들 때 make_regions_pi.py 에 넘기는 옵션. 잎마다(leaf 이름 = 파일명의 두 번째 조각) 따로 정한다. 잎을 바꾸면 주맥 좌표를 다시 정해야 한다 (leafA 에만 해당). 여기에 없는 잎은 옵션 없이 만들고 경고를 낸다.",
+  "map_final": "data/processed/regions_pi_final2/pi_empty01",
+  "leaf_options": {
+    "leafA": [
+      "--no-hull",
+      "--midrib-L",
+      "373,430,382,189",
+      "--midrib-R",
+      "1000,424,1000,236",
+      "--open-px",
+      "15"
+    ]
+  },
+  "_open_px_메모": "--open-px 15 는 12/4 p01 empty 에서 --no-hull 만으로는 왼쪽 잎 오른쪽에 배경 덩어리가 같이 잡혀(잎 길이 346px) 추가한 값. 사용자가 준 옵션이 아니라 내가 넣은 것 → 확인 필요. map_final(regions_pi_final2)은 기본 5px 로 만든 지도.",
+  "map_overrides": {
+    "p01_leafA_dark": {
+      "open_px": 17,
+      "_메모": "12/4 p01 dark empty: 15 에서는 오른 잎 윤곽에 테이프 조각이 붙음(길이 244.6px). 16 은 작은 돌기가 남고(208.0px), 17 부터 떨어짐(187.3px, 면적 21509 ≈ p01_lock 오른 잎 21386). 20 과 면적 IoU 0.965. 최소값 17 사용."
+    }
+  }
+}

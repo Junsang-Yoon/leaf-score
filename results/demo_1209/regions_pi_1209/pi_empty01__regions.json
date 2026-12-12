@@ -1,0 +1,75 @@
+{
+ "source": "data/raw_empty_1209.jpg",
+ "image_size": [
+  1280,
+  720
+ ],
+ "leaves": {
+  "L": {
+   "leaf_id": 1,
+   "length_px": 221.8,
+   "w_edge_px": 11,
+   "w_vein_px": 9,
+   "midrib": [
+    [
+     390.6067810058594,
+     416.54815673828125
+    ],
+    [
+     368.9537658691406,
+     195.78919982910156
+    ]
+   ],
+   "roi": [
+    240,
+    150,
+    560,
+    600
+   ],
+   "draft": "auto_hsv_pca_hull_wide_hsv",
+   "midrib_source": "auto_pca"
+  },
+  "R": {
+   "leaf_id": 2,
+   "length_px": 248.1,
+   "w_edge_px": 12,
+   "w_vein_px": 10,
+   "midrib": [
+    [
+     994.0,
+     455.0
+    ],
+    [
+     1004.0,
+     215.0
+    ]
+   ],
+   "roi": [
+    820,
+    170,
+    1160,
+    620
+   ],
+   "draft": "auto_hsv_pca_hull_wide_hsv",
+   "midrib_source": "manual"
+  }
+ },
+ "status": "\ucd08\uc548, \uc0ac\ub78c \ud655\uc778 \uc804",
+ "options": {
+  "leaf_hsv": [
+   15.0,
+   70.0,
+   90.0,
+   60.0
+  ],
+  "no_hull": false,
+  "open_px": 5,
+  "midrib_L": null,
+  "midrib_R": [
+   1004.0,
+   215.0,
+   994.0,
+   455.0
+  ]
+ }
+}

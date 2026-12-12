@@ -1,0 +1,5 @@
+rows=true,cols=pred,edge,vein,blade,off
+9,0,1,4
+0,10,2,2
+1,0,12,1
+0,0,0,14

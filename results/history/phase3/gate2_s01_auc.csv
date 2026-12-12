@@ -1,0 +1,8 @@
+pair,width_tip45,width_30,width_60
+smooth01 edge,0.92,0.24,0.05
+smooth01 vein,0.91,0.77,0.33
+smooth01 blade,0.9,0.23,0.18
+toothed01 edge,0.95,0.93,0.6
+toothed01 vein,0.93,0.9,0.8
+toothed01 blade,0.97,0.81,0.83
+POOLED (6 pairs),0.74,0.56,0.47

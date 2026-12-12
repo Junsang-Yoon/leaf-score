@@ -1,0 +1,5 @@
+video,person,session,bg_video,action
+data/raw_1204_rehearsal/p91_leafA_train_L_vein_touch_01.mp4,p91,train,data/raw_1204_rehearsal/p91_leafA_train_empty.mp4,left_vein_touch_01
+data/raw_1204_rehearsal/p91_leafA_train_R_edge_touch_01.mp4,p91,train,data/raw_1204_rehearsal/p91_leafA_train_empty.mp4,right_edge_touch_01
+data/raw_1204_rehearsal/p92_leafA_train_L_blade_hover_01.mp4,p92,train,data/raw_1204_rehearsal/p92_leafA_train_empty.mp4,left_blade_hover_01
+data/raw_1204_rehearsal/p92_leafA_train_R_blade_hover_01.mp4,p92,train,data/raw_1204_rehearsal/p92_leafA_train_empty.mp4,right_blade_hover_01

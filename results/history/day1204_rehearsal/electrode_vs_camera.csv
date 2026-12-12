@@ -1,0 +1,9 @@
+method,clip,set,person,el_format,leaf,truth,elec,cam,agree0,best_lag,agree_best
+v2,p01_leafA_lock_L_edge_touch_01,lock,p01,"v4 또는 v5 (LOG 형식, LOG2 없음 → 버전 구분 못 함)",L,1,0,1,0.704,1.0,0.704
+v2,p01_leafA_lock_L_edge_touch_01,lock,p01,"v4 또는 v5 (LOG 형식, LOG2 없음 → 버전 구분 못 함)",R,0,1,0,0.487,1.0,0.487
+yolo:model/fingertip_runs/day1204_rehearsal_main/weights/best.pt,p01_leafA_lock_L_edge_touch_01,lock,p01,"v4 또는 v5 (LOG 형식, LOG2 없음 → 버전 구분 못 함)",L,1,0,0,1.0,1.0,1.0
+yolo:model/fingertip_runs/day1204_rehearsal_main/weights/best.pt,p01_leafA_lock_L_edge_touch_01,lock,p01,"v4 또는 v5 (LOG 형식, LOG2 없음 → 버전 구분 못 함)",R,0,1,0,0.487,1.0,0.487
+v2,p01_leafA_lock_R_vein_touch_01,lock,p01,"v4 또는 v5 (LOG 형식, LOG2 없음 → 버전 구분 못 함)",L,0,1,0,0.493,1.0,0.493
+v2,p01_leafA_lock_R_vein_touch_01,lock,p01,"v4 또는 v5 (LOG 형식, LOG2 없음 → 버전 구분 못 함)",R,1,0,1,0.771,1.0,0.771
+yolo:model/fingertip_runs/day1204_rehearsal_main/weights/best.pt,p01_leafA_lock_R_vein_touch_01,lock,p01,"v4 또는 v5 (LOG 형식, LOG2 없음 → 버전 구분 못 함)",L,0,1,0,0.493,1.0,0.493
+yolo:model/fingertip_runs/day1204_rehearsal_main/weights/best.pt,p01_leafA_lock_R_vein_touch_01,lock,p01,"v4 또는 v5 (LOG 형식, LOG2 없음 → 버전 구분 못 함)",R,1,0,1,0.736,1.0,0.736

@@ -1,0 +1,13 @@
+clip,side,kind,frames,hand_a,hand_b,mp_false,mp_detected,mp_rate_on_a,mp_rate_on_b,mp_in_still_rep,rep,still,mp_tip_x_med,mp_tip_y_med,distB_med,distB<=30,distB2_med,distB2<=30,distA_med,distA<=30
+empty_01,-,empty,289,0,0,0,,,,,,,,,,,,,,
+empty_02,-,empty,289,0,0,0,,,,,,,,,,,,,,
+left_blade_hover_01,left,hover,199,89,87,,0,0.0,0.0,0,104,True,,,,,,,,
+left_blade_touch_01,left,touch,199,105,103,,98,0.933,0.951,1,102,True,396,351,89,1/98,22,96/98,279,0/98
+left_edge_touch_01,left,touch,199,97,95,,87,0.897,0.916,1,104,True,437,343,86,1/87,21,82/87,248,0/87
+left_none_pass_01,left,pass,199,84,56,,0,0.0,0.0,0,76,True,,,,,,,,
+left_vein_touch_01,left,touch,199,88,85,,0,0.0,0.0,0,102,True,,,,,,,,
+right_blade_hover_01,right,hover,201,93,91,,0,0.0,0.0,0,106,True,,,,,,,,
+right_blade_touch_01,right,touch,199,100,96,,0,0.0,0.0,0,145,True,,,,,,,,
+right_edge_touch_01,right,touch,201,95,88,,0,0.0,0.0,0,113,True,,,,,,,,
+right_none_pass_01,right,pass,201,101,74,,0,0.0,0.0,0,92,True,,,,,,,,
+right_vein_touch_01,right,touch,201,80,77,,0,0.0,0.0,0,82,True,,,,,,,,

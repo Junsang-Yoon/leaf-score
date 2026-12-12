@@ -1,0 +1,11 @@
+clip,frames,mp_detect
+left_blade_hover_01,199,0.0
+left_blade_touch_01,199,0.492
+left_edge_touch_01,199,0.437
+left_none_pass_01,199,0.0
+left_vein_touch_01,199,0.0
+right_blade_hover_01,201,0.0
+right_blade_touch_01,199,0.0
+right_edge_touch_01,201,0.0
+right_none_pass_01,201,0.0
+right_vein_touch_01,201,0.0
