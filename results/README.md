@@ -13,7 +13,7 @@
 | `eval_final/logs/` | 최종 평가 클립별 프레임 로그 333개 (v2·v3·YOLO × 111클립) | `outputs/day1204/eval_final/logs/` |
 | `eval_final/tip_frames.csv` | 손끝이 손톱 박스 안인지 (프레임 단위) | `outputs/day1204/eval_final/tip_frames.csv` |
 | `eval_final/mcnemar.py`, `mcnemar.md` | 평가 고정 뒤 추가한 McNemar 정확검정 (`clip_results.csv` 읽기만) | 이 저장소에서 새로 만듦 |
-| `dev_p04_rerun/` | p04 개발 클립 44개 YOLO 재실행 (d=0.01, d=0), 클립별 결과, 가장자리 놓침 분석 스크립트 | 작업 폴더 `rerun_p04_1211/` |
+| `dev_p04_rerun/` | p04 개발 클립 44개 YOLO 재실행 (d=0.01, d=0), 클립별 결과, 가장자리 놓침 분석 스크립트. `rerun.py`와 `edge_miss.py`는 개인 경로를 `~`로 바꿔서 그대로는 실행되지 않고, 경로를 자기 환경에 맞게 고쳐야 한다. | 작업 폴더 `rerun_p04_1211/` |
 | `live/run60/` | Pi 60분 무인 가동 로그 | `~/Desktop/run60_logs/` |
 | `live/failsafe/` | fail-safe 시험 로그 | `~/Desktop/failsafe_logs/` |
 | `live/session_summary.md` | 위 두 폴더 요약 (`tools/session_summary.py` 로 생성) | 이 저장소에서 생성 |
