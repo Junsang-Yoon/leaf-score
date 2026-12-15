@@ -38,7 +38,7 @@ const uint32_t FALLBACK_WAIT_MS=400;
 const uint32_t MIN_PLAY_TIME=350, MIN_TAP_PLAY_MS=650, CAM_TIMEOUT=2000;
 const uint32_t LOG_INTERVAL=100, MAX_RECORD_TIME=120000UL;
 const uint32_t INSTRUMENT_LENGTH=125000UL, HINT_SAFETY_TIMEOUT=180000UL;
-const uint16_t HINT_EDGE=201, HINT_VEIN=202, HINT_BLADE=203; // Needed on BOTH SD cards.
+const uint16_t HINT_EDGE=202, HINT_VEIN=201, HINT_BLADE=203; // Needed on BOTH SD cards.
 const uint16_t INTRO_FILE=301, OUTRO_FILE=302; // Played on LEFT (RIGHT if LEFT not ready).
 const uint16_t HINT_NO_PART_FILE=0; // 0 = silent when no part is known (e.g. set 1 for old /mp3/0001).
 const uint32_t HINT_PART_WINDOW=3000, INTRO_MAX_MS=20000, OUTRO_MAX_MS=25000;

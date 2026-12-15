@@ -8,6 +8,8 @@
 MediaPipe 는 쓰지 않는다.
 """
 import argparse
+import subprocess
+import os
 import csv
 import json
 import math
@@ -491,8 +493,10 @@ class PostcardReceiver:
         POSTCARD_BEGIN,2,<session>,<duration_ms>,<count> / EV,<t_ms>,<left_code>,<right_code> × count / POSTCARD_END,<session>,<count>
     블록 사이에 낀 다른 줄(LOG 등)은 무시한다. 형식·세션·개수가 어긋나거나 중간에 끊긴 블록은 버리고 self.rejected 에 이유를 남긴다.
     같은 세션·같은 내용이 다시 오면(GET_POSTCARD 재전송 등) 저장하지 않는다 (self.duplicates)."""
-    def __init__(self, out_dir, uploader=upload_postcard, wall=time.time):
-        self.dir = Path(out_dir); self.uploader = uploader; self.wall = wall
+    def __init__(self, out_dir, uploader=upload_postcard, wall=time.time, mode="test", device_id="leafscore-pi-01", reduce_motion=False):
+        assert mode in ("test", "live")
+        self.mode = mode; self.device_id = device_id; self.reduce_motion = reduce_motion
+        self.dir = Path(out_dir) / mode; self.uploader = uploader; self.wall = wall
         self.rec = None; self.cur = None
         self.saved = []; self.rejected = []; self.duplicates = 0; self._seen = set()
 
@@ -511,16 +515,20 @@ class PostcardReceiver:
         """한 줄을 먹인다. 완성 블록이 저장되면 저장 경로(Path)를, 아니면 None 또는 상태 문자열을 돌려준다."""
         f = line.strip().split(",")
         tag = f[0]
+        if line.startswith("CALIBRATING:"):
+            self.rec = None; self.cur = None; self._seen.clear()
+            return None
         if tag == "REC_START":
             v = self._ints(f[1:4])
             if v and len(f) == 4 and v[0] == 2:
-                self.rec = dict(session=v[1], arduino_ms=v[2], pi_ts=pi_ts)
+                if not self.rec or (self.rec["session"], self.rec["arduino_ms"]) != (v[1], v[2]):
+                    self.rec = dict(session=v[1], arduino_ms=v[2], pi_ts=pi_ts, uuid=str(uuid.uuid4()), started_at=datetime.fromtimestamp(self.wall()).astimezone().isoformat())
             return None
         if tag == "POSTCARD_BEGIN":
             if self.cur is not None:
                 self._reject("이전 블록이 END 없이 끊김")
             v = self._ints(f[1:5])
-            if v is None or len(f) != 5 or v[0] != 2 or v[2] < 0 or v[3] < 0:
+            if v is None or len(f) != 5 or v[0] != 2 or not 0 < v[2] <= 120000 or not 1 <= v[3] <= 80 or not 0 <= v[1] <= 4294967295:
                 return self._reject(f"BEGIN 형식/버전 이상: {line.strip()[:60]}")
             self.cur = dict(session=v[1], duration_ms=v[2], count=v[3], events=[], bad=None, pi_ts=pi_ts)
             return None
@@ -530,6 +538,10 @@ class PostcardReceiver:
             if v is None or len(f) != 4:
                 c["bad"] = c["bad"] or f"EV 형식 이상: {line.strip()[:40]}"; return None
             t, l, r = v
+            if len(c["events"]) >= c["count"]:
+                return self._reject("EV exceeds expected count")
+            if t < 0:
+                c["bad"] = c["bad"] or "negative event time"
             if l not in VALID_CODES["L"] or r not in VALID_CODES["R"]:
                 c["bad"] = c["bad"] or f"소리 코드 이상 L={l} R={r}"
             elif c["events"] and t < c["events"][-1]["t_ms"]:
@@ -548,21 +560,36 @@ class PostcardReceiver:
                 return self._reject(f"세션 불일치 BEGIN={c['session']} END={v[0]}")
             if not (v[1] == c["count"] == len(c["events"])):
                 return self._reject(f"개수 불일치 BEGIN={c['count']} EV={len(c['events'])} END={v[1]}")
+            if not c["events"] or c["events"][0] != dict(t_ms=0, left=0, right=0):
+                return self._reject("missing initial silence")
             self.cur = None
-            key = (c["session"], c["duration_ms"], tuple((e["t_ms"], e["left"], e["right"]) for e in c["events"]))
+            key = ((self.rec or {}).get("uuid"), c["session"], c["duration_ms"], tuple((e["t_ms"], e["left"], e["right"]) for e in c["events"]))
             if key in self._seen:
                 self.duplicates += 1; return "duplicate"
+            try:
+                path = self._save(c)
+            except OSError as e:
+                return self._reject("save failed: " + str(e))
             self._seen.add(key)
-            return self._save(c)
+            return path
         return None
 
     def _save(self, c):
-        now = datetime.fromtimestamp(self.wall()); uid = str(uuid.uuid4())
+        now = datetime.fromtimestamp(self.wall()).astimezone()
+        matching = self.rec if self.rec and self.rec["session"] == c["session"] else None
+        uid = matching["uuid"] if matching else str(uuid.uuid4())
         rec = dict(uuid=uid, protocol=2, saved_at=now.isoformat(timespec="seconds"), session=c["session"], duration_ms=c["duration_ms"],
                    event_count=c["count"], events=c["events"], rec_start=self.rec if self.rec and self.rec["session"] == c["session"] else None,
-                   note="UNO 세션은 부팅 후 카운터라 영구 ID 가 아님. uuid 는 Pi 가 발급한 체험 ID. test/live 미구분.")
+                   mode=self.mode, device_id=self.device_id, started_at=matching["started_at"] if matching else None,
+                   playback_preferences={"reduce_motion": self.reduce_motion},
+                   note="commanded sound states, not raw contacts or microphone recording")
         self.dir.mkdir(parents=True, exist_ok=True)
-        path = self.dir / f"{now.strftime('%Y%m%d-%H%M%S')}_{uid}.json"
+        path = self.dir / f"{uid}.json"
+        if path.exists():
+            old = json.loads(path.read_text())
+            if old["events"] == rec["events"] and old["duration_ms"] == rec["duration_ms"]:
+                return path
+            raise OSError("session UUID conflict; original preserved")
         tmp = path.with_suffix(".tmp"); tmp.write_text(json.dumps(rec, ensure_ascii=False, indent=1)); tmp.replace(path)
         self.saved.append(path)
         try:
@@ -574,6 +601,8 @@ class PostcardReceiver:
 
 # ---------------- 메인 ----------------
 def run(args, quiet=False):
+    if getattr(args,"postcard_audio",False) and not (args.serial and (getattr(args,"dual",False) or getattr(args,"postcards_dir",None))):
+        raise ValueError("--postcard-audio requires --serial and --dual (or --postcards-dir)")
     if args.source == "pi":
         src = PiSource(args.lens_position, args.awb, args.colour_gains, args.lock_ae, rotate180=args.rotate180)
     else:
@@ -630,10 +659,25 @@ def run(args, quiet=False):
         afh = open(apath, "w", newline=""); alog = csv.writer(afh)
         alog.writerow(["pi_ts_s", "line"])
         print(f"[arduino-log] {apath}")
+    audio_worker = None; audio_log = None
     pc = None   # 소리엽서 수신 (--dual 이거나 --postcards-dir 를 줬을 때, 시리얼이 있을 때만)
     if ser is not None and (dual or getattr(args, "postcards_dir", None)):
-        pc = PostcardReceiver(getattr(args, "postcards_dir", None) or ROOT / "outputs/postcards")
+        pc = PostcardReceiver(getattr(args, "postcards_dir", None) or ROOT / "outputs/postcards",
+                              mode=getattr(args,"postcard_mode","test"), device_id=getattr(args,"device_id","leafscore-pi-01"),
+                              reduce_motion=getattr(args,"postcard_reduce_motion",False))
         print(f"[postcard] 완성 블록을 {pc.dir} 에 저장")
+        if getattr(args,"postcard_audio",False):
+            pc.dir.mkdir(parents=True,exist_ok=True)
+            audio_log = open(pc.dir / "audio-worker.log", "a")
+            env = dict(os.environ, OPENBLAS_NUM_THREADS="1", OMP_NUM_THREADS="1")
+            try:
+                audio_worker = subprocess.Popen([sys.executable, str(Path(__file__).with_name("postcard_worker.py")),
+                    "--input",str(pc.dir),"--output",str(pc.dir / "generated"),
+                    "--sounds",str(args.postcard_sounds)], stdout=audio_log,stderr=subprocess.STDOUT,env=env)
+                print("[postcard] audio worker started; see audio-worker.log")
+            except OSError as e:
+                print(f"[postcard] worker unavailable; raw records retained: {e}")
+                audio_log.close(); audio_log = None
     log = None; fh = None
     if args.log:
         Path(args.log).parent.mkdir(parents=True, exist_ok=True)
@@ -759,6 +803,11 @@ def run(args, quiet=False):
                     print(f"[통계 {now - t0:6.1f}s] 처리 평균 {np.mean(win_ms):.1f} ms (p95 {np.percentile(win_ms, 95):.1f}) | 실제 fps {win_n / (now - win_t):.1f} | 판정 {last_dec}", flush=True)
                 win_t = now; win_n = 0; win_ms = []
     finally:
+        if audio_worker is not None:
+            audio_worker.terminate()
+            try: audio_worker.wait(timeout=3)
+            except subprocess.TimeoutExpired: audio_worker.kill(); audio_worker.wait()
+        if audio_log: audio_log.close()
         src.close()
         if fh: fh.close()
         if afh: afh.close()
@@ -782,6 +831,11 @@ def parse(argv=None):
     ap.add_argument("--heartbeat", type=float, default=0.5, help="시리얼: 판정이 안 바뀌어도 이 초마다 현재 판정을 다시 보냄 (아두이노가 2초 안에 글자가 없으면 전극으로 되돌아가므로 필요). 0 이면 바뀔 때만")
     ap.add_argument("--dual", action="store_true", help="왼쪽·오른쪽 잎을 각각 따로 판정해 'STATE,<L>,<R>' 로 보냄 (UNO v5 dual, docs/PI-PROTOCOL-v2.md). 잎마다 손끝·StreamRule 따로, 규칙·고정값은 같음. 변화 즉시 + --heartbeat 초마다. 소리엽서 블록 수신·저장도 켜짐. 기본 꺼짐")
     ap.add_argument("--postcards-dir", default=None, help="UNO 소리엽서(REC_START/POSTCARD_*) 완성 블록을 저장할 폴더 (--dual 이면 기본 outputs/postcards, --serial 필요)")
+    ap.add_argument("--postcard-audio", action="store_true", help="Generate postcard WAV in a separate worker; requires --serial and --dual or --postcards-dir")
+    ap.add_argument("--postcard-mode", choices=["test","live"], default="test")
+    ap.add_argument("--device-id", default="leafscore-pi-01")
+    ap.add_argument("--postcard-sounds", default=str(ROOT / "sounds"))
+    ap.add_argument("--postcard-reduce-motion", action="store_true")
     ap.add_argument("--tip", choices=["bg", "yolo"], default="bg", help="손끝 찾는 방법. bg = 배경차분 (기본, 지금 동작 그대로). yolo = 배경차분으로 손이 있는 잎만 골라 그 잎 ROI 에만 YOLO(손톱 박스) 실행, 박스 중심을 손끝으로 사용 (--tip-shift 로 손가락 안쪽 d-이동)")
     ap.add_argument("--weights", default=None, help="--tip yolo: 가중치 (.pt, 또는 NCNN 변환 폴더 예 best_ncnn_model)")
     ap.add_argument("--yolo-imgsz", type=int, default=320, help="--tip yolo: ROI 크롭을 넣는 입력 크기 (학습 때와 같게)")

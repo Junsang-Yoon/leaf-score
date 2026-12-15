@@ -1,0 +1,68 @@
+nohup: ignoring input
+[기준선 고정값] {'theta': 0.3, 'T': 0.1, 'k': 0.1, 'entry_s': 0.2, 'vmax_frac': 0.012} | 피부색 {'cr': (125, 150), 'cb': (95, 125), 'y_min': 60} | ROI {'L': (240, 150, 560, 600), 'R': (820, 170, 1160, 620)}
+[0:13:44.806200499] [1902] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:330 [0mlibcamera v0.5.2+99-bfd68f78
+[0:13:44.813385972] [1913] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:720 [0mlibpisp version v1.2.1 981977ff21f3 29-04-2025 (14:13:50)
+[0:13:44.907448312] [1913] [1;32m INFO [1;37mIPAProxy [1;34mipa_proxy.cpp:180 [0mUsing tuning file /usr/share/libcamera/ipa/rpi/pisp/imx708.json
+[0:13:44.915960111] [1913] [1;32m INFO [1;37mCamera [1;34mcamera_manager.cpp:220 [0mAdding camera '/base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a' for pipeline handler rpi/pisp
+[0:13:44.915984761] [1913] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1179 [0mRegistered camera /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a to CFE device /dev/media0 and ISP device /dev/media1 using PiSP variant BCM2712_D0
+[0:13:44.919577154] [1902] [1;32m INFO [1;37mCamera [1;34mcamera.cpp:1215 [0mconfiguring streams: (0) 1280x720-RGB888/Rec709/Rec709/None/Full (1) 2304x1296-RGGB_PISP_COMP1/RAW
+[0:13:44.919682126] [1913] [1;32m INFO [1;37mRPI [1;34mpisp.cpp:1483 [0mSensor: /base/axi/pcie@1000120000/rp1/i2c@80000/imx708@1a - Selected sensor format: 2304x1296-SRGGB10_1X10/RAW - Selected CFE format: 2304x1296-PC1R/RAW
+[pi] 센서 모드 요청 2304x1296 → 설정된 센서: output_size=(2304, 1296) bit_depth=10 | 출력 main=(1280, 720)
+[pi] 실제 ScalerCrop=(0, 0, 4608, 2592) (전체 화면이면 센서 전체 영역, 예 (0, 0, 2304, 1296)) | 센서 모드 목록 중 선택됨: (2304, 1296)
+[pi] LensPosition=2.5 AWB=indoor 노출=자동 180도회전=켜짐
+[bg] 빈 화면 3.0초 학습 중 (손을 치우세요)
+[tip] YOLO (model/fingertip_runs/day1204_full/weights/best_ncnn_model) imgsz=320 device=cpu 박스 없음 처리=none | min-conf=0.35 (명령줄), 게이트 방식=immediate: 배경차분으로 손이 있는 잎만 골라 그 잎에만 실행
+[tip-shift] 손끝 이동 0.01 × 잎 길이 217.4px = 2.17px
+[arduino-log] outputs/realtime/demo1208a_arduino.csv
+[postcard] 완성 블록을 outputs/postcards/test 에 저장
+[postcard] audio worker started; see audio-worker.log
+[통계   10.0s] 처리 평균 11.4 ms (p95 12.7) | 실제 fps 30.1 | 판정 X
+[통계   20.1s] 처리 평균 12.4 ms (p95 12.7) | 실제 fps 30.0 | 판정 X
+[통계   30.1s] 처리 평균 12.0 ms (p95 12.7) | 실제 fps 30.0 | 판정 X
+[통계   40.1s] 처리 평균 11.5 ms (p95 12.7) | 실제 fps 30.0 | 판정 X
+[통계   50.1s] 처리 평균 11.4 ms (p95 12.7) | 실제 fps 30.0 | 판정 X
+[통계   60.1s] 처리 평균 12.4 ms (p95 12.8) | 실제 fps 30.0 | 판정 X
+[통계   70.2s] 처리 평균 12.4 ms (p95 12.7) | 실제 fps 30.0 | 판정 X
+[통계   80.2s] 처리 평균 11.2 ms (p95 12.7) | 실제 fps 30.0 | 판정 X
+[통계   90.2s] 처리 평균 11.3 ms (p95 12.7) | 실제 fps 30.0 | 판정 X
+[통계  100.3s] 처리 평균 12.4 ms (p95 12.9) | 실제 fps 30.0 | 판정 X
+[통계  110.3s] 처리 평균 11.4 ms (p95 12.7) | 실제 fps 30.0 | 판정 X
+[통계  120.3s] 처리 평균 11.5 ms (p95 12.7) | 실제 fps 30.0 | 판정 X
+[통계  130.3s] 처리 평균 11.9 ms (p95 12.9) | 실제 fps 30.0 | 판정 X
+[통계  140.4s] 처리 평균 11.4 ms (p95 12.7) | 실제 fps 30.0 | 판정 X
+[통계  150.4s] 처리 평균 12.4 ms (p95 12.7) | 실제 fps 30.0 | 판정 X
+[통계  160.4s] 처리 평균 12.4 ms (p95 12.8) | 실제 fps 30.0 | 판정 X
+[통계  170.5s] 처리 평균 11.3 ms (p95 12.7) | 실제 fps 30.0 | 판정 X
+[통계  180.5s] 처리 평균 11.4 ms (p95 12.8) | 실제 fps 29.8 | 판정 X
+[통계  190.5s] 처리 평균 11.3 ms (p95 12.7) | 실제 fps 30.0 | 판정 X
+[통계  200.6s] 처리 평균 11.3 ms (p95 12.7) | 실제 fps 30.0 | 판정 X
+[통계  210.6s] 처리 평균 11.3 ms (p95 12.7) | 실제 fps 30.0 | 판정 X
+[통계  220.6s] 처리 평균 11.6 ms (p95 12.7) | 실제 fps 30.0 | 판정 X
+[통계  230.7s] 처리 평균 12.0 ms (p95 12.8) | 실제 fps 30.0 | 판정 X
+[통계  240.7s] 처리 평균 12.1 ms (p95 12.7) | 실제 fps 30.0 | 판정 X
+[통계  250.7s] 처리 평균 11.5 ms (p95 12.7) | 실제 fps 30.0 | 판정 X
+[통계  260.7s] 처리 평균 11.4 ms (p95 12.7) | 실제 fps 30.0 | 판정 X
+Traceback (most recent call last):
+  File "/home/leaf/leaf-score/realtime/leafscore_rt.py", line 873, in <module>
+    r = run(a)
+        ^^^^^^
+  File "/home/leaf/leaf-score/realtime/leafscore_rt.py", line 705, in run
+    im = src.read()
+         ^^^^^^^^^^
+  File "/home/leaf/leaf-score/realtime/leafscore_rt.py", line 356, in read
+    return self.cam.capture_array()   # RGB888 은 메모리 순서가 BGR → OpenCV 와 호환
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/picamera2/picamera2.py", line 2120, in capture_array
+    return self.dispatch_functions([partial(self.capture_array_, name)], wait, signal_function)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/picamera2/picamera2.py", line 1466, in dispatch_functions
+    return job.get_result(timeout=timeout) if wait else job
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/picamera2/job.py", line 87, in get_result
+    return self._future.result(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/concurrent/futures/_base.py", line 451, in result
+    self._condition.wait(timeout)
+  File "/usr/lib/python3.11/threading.py", line 320, in wait
+    waiter.acquire()
+KeyboardInterrupt
