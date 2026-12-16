@@ -1,0 +1,31 @@
+trial,target,sounds_in_uno_log,camera_side_cause,verdict
+1,LV,LV,normal,correct_within_0.5s
+2,hover,silent,-,silent_ok
+3,RE,RE,normal,correct_within_0.5s
+4,LB,LB,normal,correct_within_0.5s
+5,RV,RV,normal,correct_within_0.5s
+6,hover,silent,-,silent_ok
+7,RB,RB,normal,correct_within_0.5s
+8,hover,silent,-,silent_ok
+9,LE,LE,normal,correct_within_0.5s
+10,LB,LE (2.1 s) > touched again > default > LB,hand detection unstable,wrong_region
+11,LE,LE,normal,correct_within_0.5s
+12,LE,default 0.4 s > LE,normal,correct_within_0.5s
+13,RV,RV,normal,correct_within_0.5s
+14,RE,RE,normal,correct_within_0.5s
+15,LV,default only,nail not detected (max conf 0.33),default_only
+16,RV,RV,normal,correct_within_0.5s
+17,RE,default 0.4 s > RE,normal,correct_within_0.5s
+18,RB,default 3.0 s > RB,nail detected late,correct_late
+19,RE,default only,nail detected but outside the region map,default_only
+20,LV,default only,nail not detected (different person touching),default_only
+21,RB,default only,nail not detected (max conf 0.23),default_only
+22,LB,default only,nail not detected (max conf 0.14),default_only
+23,hover,silent,-,silent_ok
+24,RB,default 1.4 s > RB,detection unstable,correct_late
+25,LE,default only,nail detected but outside the region map,default_only
+26,RV,default > RB,wrong decision,wrong_region
+27,hover,silent,-,silent_ok
+28,hover,silent,-,silent_ok
+29,LV,default only,nail not detected (max conf 0.37),default_only
+30,LB,default only,nail not detected (max conf 0.14),default_only

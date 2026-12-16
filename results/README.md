@@ -17,7 +17,8 @@
 | `live/run60/` | Pi 60분 무인 가동 로그 | `~/Desktop/run60_logs/` |
 | `live/failsafe/` | fail-safe 시험 로그 | `~/Desktop/failsafe_logs/` |
 | `live/session_summary.md` | 위 두 폴더 요약 (`tools/session_summary.py` 로 생성) | 이 저장소에서 생성 |
-| `demo_1208/` | 12/8 시연 로그 (csv·txt, 세션 a–d). 엽서 ID는 `postcard-N`으로 바꿈. 같은 묶음의 `hintswap` 파일 3개는 넣지 않음 | `~/Desktop/pi_bundle_1215.tgz` 의 `outputs/realtime/demo1208a~d*` |
+| `live/trials_1205/` | 12/5 연출 시험 30회 판정표(`trials30_run60.csv`), 조건 A·B 결과(`conditions_AB_hintswap.md`)와 그 세션 로그(`hintswap.csv`·`hintswap_arduino.csv`·`hintswap_console.txt`, 엽서 ID는 `postcard-N`으로 바꿈), 지연 17회(`latency_60fps.csv`). 설명은 폴더 안 `README.md` | `~/Downloads/trials_1205_records.zip` (표 4개), `~/Desktop/pi_bundle_1215.tgz` 의 `outputs/realtime/hintswap*` (로그 3개) |
+| `demo_1208/` | 12/8 시연 로그 (csv·txt, 세션 a–d). 엽서 ID는 `postcard-N`으로 바꿈. 같은 묶음의 `hintswap` 파일 3개는 여기 대신 `live/trials_1205/` 에 있음 | `~/Desktop/pi_bundle_1215.tgz` 의 `outputs/realtime/demo1208a~d*` |
 | `demo_1208/session_summary.md` | 시연 세션 요약 (`tools/session_summary.py` 로 생성) | 이 저장소에서 생성 |
 | `demo_1209/` | 12/9 시연 로그 (csv·txt·log) + 그날 부위 지도 `regions_pi_1209/` (json·npy만) | `~/Desktop/demo1209_logs/` (jpg 2개 제외) |
 | `demo_1209/session_summary.md` | 시연 세션 요약 (`tools/session_summary.py` 로 생성) | 이 저장소에서 생성 |
