@@ -7,9 +7,17 @@
 > | `results/` | 최종 평가·선택 기록·실시간 가동·시연 로그와 요약 ([`results/README.md`](results/README.md)) |
 > | `models/` | 최종·배포 모델(`day1204_full`, NCNN 포함)과 선택용 모델(`day1204_main`), `SHA256SUMS.txt` |
 > | `dataset_meta/` | 부위 지도(json·npy), 손톱 박스 라벨(txt), 클립 목록(manifest) — 이미지·영상 없음 |
-> | `hardware/` | 회로·SD 카드 정보 (`sd_left_1208.csv`: 음원 파일 이름·크기·md5·길이, 음원 자체는 없음) |
+> | `hardware/` | 부품·배선 표([`hardware/README.md`](hardware/README.md)), 배선도 `wiring_diagram.png`, 부품 번호를 붙인 장치 사진 `station_labelled.png`(사람 없음), SD 카드 정보 `sd_left_1208.csv`(음원 파일 이름·크기·md5·길이, 음원 자체는 없음) |
 > | `docs/records/` | 실행·결정 기록 원문 ([`docs/records/README.md`](docs/records/README.md)) |
 > | `tools/` | 세션 로그 요약 스크립트 `session_summary.py` |
+
+## Quick start
+
+- 재현: [재현 순서](#재현-순서) → [실행 명령](#실행-명령) (Pi 실시간 루프·UNO 업로드)
+- 배선도: [`hardware/wiring_diagram.png`](hardware/wiring_diagram.png), 장치 사진과 부품 표: [`hardware/README.md`](hardware/README.md)
+- 데이터 시트: [`docs/data_sheet.md`](docs/data_sheet.md) (보고서 4절과 같은 내용)
+- 라벨링 규칙: [`docs/labeling_rulebook_draft.md`](docs/labeling_rulebook_draft.md)
+- 실패 기록: [`docs/failures.md`](docs/failures.md)
 
 보드에 고정한 잎 두 장을 위에서 찍고, 손끝이 가장자리(edge)·잎맥(vein)·잎면(blade) 중 어디를 만졌는지 판정한 뒤 Arduino UNO 로 부위 소리를 재생한다. Raspberry Pi 5 + Camera Module 3 에서 실시간으로 돈다.
 
@@ -69,7 +77,7 @@ config.yaml, requirements.txt
 
 ## 펌웨어
 
-**데모 펌웨어는 v5.6** (`arduino/LeafScore_UNO_v5_6_guides/LeafScore_UNO_v5_6_guides.ino`, md5 `b987694b3b610084da181fd29ddf48dd`). `LeafScore_UNO_v5_dual`·`LeafScore_UNO_v4_cam` 은 이전 버전이다.
+**데모 펌웨어는 v5.6** (`arduino/LeafScore_UNO_v5_6_guides/LeafScore_UNO_v5_6_guides.ino`, md5 `ad4967d63466f0076a8a22033eaeabe5`). `LeafScore_UNO_v5_dual`·`LeafScore_UNO_v4_cam` 은 이전 버전이다.
 
 업로드: Arduino IDE 에서 보드 Arduino Uno, 라이브러리 `CapacitiveSensor`, `DFRobotDFPlayerMini` 설치 후 업로드, 시리얼 모니터 115200.
 
